@@ -15,7 +15,8 @@ const userSchema = new mongoose.Schema({
   },
   password: {
     type: String,
-    required: true
+    required: true,
+    select: false // only login asks for it, with .select("+password")
   },
   role: { 
     type: String,
